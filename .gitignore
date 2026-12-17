@@ -21,3 +21,25 @@ backend/storage/clips/*
 !backend/storage/clips/.gitkeep
 backend/storage/thumbnails/*
 !backend/storage/thumbnails/.gitkeep
+
+# --- Cleanup & Security ---
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.bat
+*.cmd
+.claude/
+.team/
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+dist/
+build/
+*.zip
+*.bak
+*.log
+*-logs.txt
